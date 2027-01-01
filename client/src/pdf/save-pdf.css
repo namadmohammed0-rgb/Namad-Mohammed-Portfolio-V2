@@ -1,0 +1,54 @@
+:where(button.save-pdf) {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+button.save-pdf.link,
+.resume-contact .links button.save-pdf {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+button.save-pdf.cta.alt {
+  margin-left: 0.5em;
+  border: 1.5px solid #317b7c;
+  color: #317b7c;
+  font-weight: 700;
+}
+button.save-pdf.cta {
+  padding: 0.65em 1.1em;
+}
+button.save-pdf.button {
+  padding: 9px 18px;
+  border: 1.5px solid #1a1a1a;
+  font-weight: 600;
+}
+.pdf-status {
+  position: fixed;
+  left: 50%;
+  bottom: 20px;
+  z-index: 50;
+  transform: translateX(-50%);
+  max-width: calc(100% - 32px);
+  padding: 10px 16px;
+  border-radius: 4px;
+  background: #1a1a1a;
+  color: #fff;
+  font:
+    14px/1.4 Arial,
+    sans-serif;
+}
+@media print {
+  .pdf-status {
+    display: none;
+  }
+}
+
+/* Applied only while the PDF is being captured */
+.pdf-export [data-pdf-omit],
+.pdf-export .contact-line:not(.details) > ::after {
+  display: none !important;
+}
